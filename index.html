@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All Links</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #0a0f2c, #3f0071, #00ffcc);
+      background-attachment: fixed;
+      animation: fadeIn 2s ease-in;
+      color: white;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 20px;
+      backdrop-filter: blur(6px);
+    }
+
+    .logo {
+      margin-bottom: 0.5px;
+      padding: 20px;
+      border-radius: 10px;
+      transition: transform 0.3s;
+    }
+
+    .logo img {
+      height: 158px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .logo:hover img {
+      transform: scale(1.05);
+      box-shadow: 0 0 30px rgba(0, 0, 0, 0.6); /* Doubled black glow */
+    }
+
+    .about {
+      font-size: 30px;
+      font-weight: bold;
+      margin-bottom: 30px;
+      color: #00ffcc;
+      text-align: center;
+    }
+
+    .button {
+      display: flex;
+      align-items: center;
+      background-color: rgba(255, 255, 255, 0.1);
+      padding: 15px 20px;
+      margin: 10px 0;
+      border-radius: 8px;
+      text-decoration: none;
+      color: white;
+      width: 90%;
+      max-width: 280px;
+      transition: background-color 0.3s, transform 0.3s, box-shadow 0.3s;
+    }
+
+    .button:hover {
+      background-color: rgba(0, 255, 204, 0.2);
+      transform: translateY(-3px);
+      box-shadow: 0 0 15px #00ffcc;
+    }
+
+    .small-logo {
+      width: 60px;
+      height: 60px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-right: 15px;
+      overflow: hidden;
+    }
+
+    .small-logo img {
+      width: 50px;
+      height: 50px;
+    }
+
+    .button-text {
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    .youtube { color: #ff4c4c; }
+    .telegram { color: #00bfff; }
+    .maps { color: #00ff99; }
+    .webpage { color: #ffcc00; }
+
+    .footer {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 12px;
+    }
+
+    .circle-logo {
+      width: 60px;
+      height: 60px;
+      background-color: rgba(255, 255, 255, 0.1);
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-decoration: none;
+      transition: background-color 0.3s, transform 0.3s, box-shadow 0.3s;
+      overflow: hidden;
+    }
+
+    .circle-logo img {
+      width: 50px;
+      height: 50px;
+    }
+
+    .circle-logo:hover {
+      background-color: rgba(0, 255, 204, 0.2);
+      transform: scale(1.1);
+      box-shadow: 0 0 12px #00ffcc;
+    }
+
+    .footer-icon2 img {
+      width: 42px;
+      height: 42px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">
+      <a href="https://www.instagram.com/made_easy_begusarai">
+        <img src="logo.png" alt="Main Logo" />
+      </a>
+    </div>
+
+    <div class="about">MADE EASY CBSE CLASSES BEGUSARAI</div>
+
+    <a href="https://www.youtube.com/@made_easy_begusarai" class="button">
+      <div class="small-logo">
+        <img src="youtube.png" alt="YouTube" />
+      </div>
+      <div class="button-text youtube">SUBSCRIBE</div>
+    </a>
+
+    <a href="https://t.me/Made_Easy_CBSE_Classes_Begusarai" class="button">
+      <div class="small-logo">
+        <img src="telegram.png" alt="Telegram" />
+      </div>
+      <div class="button-text telegram">JOIN NOW</div>
+    </a>
+
+    <a href="https://maps.app.goo.gl/B21sMFF73wTeNnw29" class="button">
+      <div class="small-logo">
+        <img src="maps.png" alt="Google Maps" />
+      </div>
+      <div class="button-text maps">VISIT US</div>
+    </a>
+
+    <a href="https://madeeasycbseclasses.github.io/MadeEasyCBSEClasses/" class="button">
+      <div class="small-logo">
+        <img src="webpage.png" alt="Webpage" />
+      </div>
+      <div class="button-text webpage">WEBPAGE</div>
+    </a>
+
+    <div class="footer">
+      <a href="tel:+916202732902" class="circle-logo">
+        <img src="footer-icon1.png" alt="Footer Icon 1" />
+      </a>
+      <a href="https://wa.me/916202732902" class="circle-logo footer-icon2">
+        <img src="footer-icon2.png" alt="Footer Icon 2" />
+      </a>
+    </div>
+  </div>
+</body>
+</html>
